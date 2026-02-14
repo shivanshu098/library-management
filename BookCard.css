@@ -1,0 +1,18 @@
+.book-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f3f4f6;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 12px;
+}
+
+.remove-btn {
+  background-color: #ef4444;
+  border: none;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
